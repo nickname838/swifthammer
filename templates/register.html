@@ -1,0 +1,32 @@
+{% extends "base.html" %}
+
+{% block title %}Регистрация{% endblock %}
+
+{% block content %}
+<div class="max-w-md mx-auto bg-white p-8 rounded-lg shadow mt-8">
+    <h2 class="text-2xl font-bold text-center mb-6">Регистрация</h2>
+    
+    <form method="post" action="/api/register">
+        <div class="mb-4">
+            <label class="block text-gray-700 mb-2" for="username">Имя пользователя</label>
+            <input type="text" id="username" name="username" required
+                   class="w-full px-3 py-2 border rounded-lg focus:outline-none focus:ring-2 focus:ring-indigo-500">
+        </div>
+        
+        <div class="mb-6">
+            <label class="block text-gray-700 mb-2" for="password">Пароль</label>
+            <input type="password" id="password" name="password" required
+                   class="w-full px-3 py-2 border rounded-lg focus:outline-none focus:ring-2 focus:ring-indigo-500">
+        </div>
+        
+        <button type="submit" 
+                class="w-full bg-indigo-600 text-white py-2 rounded-lg hover:bg-indigo-700 transition">
+            Зарегистрироваться
+        </button>
+    </form>
+    
+    <p class="text-center mt-4 text-gray-600">
+        Уже есть аккаунт? <a href="/login" class="text-indigo-600 hover:underline">Войдите</a>
+    </p>
+</div>
+{% endblock %}
